@@ -28,26 +28,8 @@
 
 ## Схема базы данных и ER-диаграмма
 
-```mermaid
-erDiagram
-    EQUIPMENT {
-        INTEGER id PK "AUTOINCREMENT"
-        TEXT name "NOT NULL"
-        TEXT type "NOT NULL"
-        TEXT serial_number "NOT NULL UNIQUE"
-        TEXT status "CHECK (status IN ('available', 'in_use'))"
-    }
+<img width="748" height="244" alt="image" src="https://github.com/user-attachments/assets/461cea5c-3bc6-4fe9-8de7-1c3797f8f9ae" />
 
-    LOANS {
-        INTEGER id PK "AUTOINCREMENT"
-        INTEGER equipment_id FK "NOT NULL -> equipment(id)"
-        TEXT borrower "NOT NULL"
-        TEXT issue_date "NOT NULL (YYYY-MM-DD)"
-        TEXT return_date "NULL если выдача активна"
-    }
-
-    EQUIPMENT ||--o{ LOANS : "выдаётся (1 ко многим)"
-```
 
 Текстовое описание таблиц:
 - `equipment(id, name, type, serial_number, status)` — хранит единицы лабораторного оборудования. `status` принимает значения `'available'` («В наличии») или `'in_use'` («В использовании»).
@@ -129,3 +111,14 @@ curl -X POST http://localhost:3000/api/loans/1/return \
   -H "Content-Type: application/json" \
   -d '{"return_date":"2026-11-27"}'
 ```
+
+
+## Примеры работы
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/5fd9cb30-1d23-4a88-8c6a-37cfdf770ef4" />
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/8fd7bb67-b393-45df-9c08-ed59cdbe10cd" />
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/817becd2-77a8-48e6-9656-78beeaf4804e" />
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/c2af65e9-7202-46a8-ae5e-fda7131f6179" />
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/983c502a-caad-4db3-a434-fb10715c3124" />
+
+
+
