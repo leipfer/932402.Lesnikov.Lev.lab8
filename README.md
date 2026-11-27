@@ -114,11 +114,14 @@ curl -X POST http://localhost:3000/api/loans/1/return \
 
 
 ## Примеры работы
-<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/5fd9cb30-1d23-4a88-8c6a-37cfdf770ef4" />
-<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/8fd7bb67-b393-45df-9c08-ed59cdbe10cd" />
-<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/817becd2-77a8-48e6-9656-78beeaf4804e" />
-<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/c2af65e9-7202-46a8-ae5e-fda7131f6179" />
-<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/983c502a-caad-4db3-a434-fb10715c3124" />
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/f173df4a-5537-4f14-b44e-b7fa71687828" />
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/cf50d277-4655-4edb-88c2-ec0e3cc54000" />
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/e0755983-8213-4a68-bb11-5887c46491ce" />
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/4c81ddbc-71e4-43a5-b6f1-6c4dbbfb0c0b" />
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/4c5fe8ad-7519-4793-8820-385461b8dd7a" />
+<img width="2560" height="1433" alt="image" src="https://github.com/user-attachments/assets/18fc906c-fc26-4a8c-96f9-28383650b138" />
+
+
 
 
 
