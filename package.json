@@ -1,0 +1,24 @@
+{
+  "name": "lab8-equipment-accounting",
+  "version": "1.0.0",
+  "description": "Лабораторная работа №8: Система учёта оборудования (лаборатория), Вариант 20",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "express",
+    "sqlite",
+    "crud",
+    "equipment",
+    "lab8"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0",
+    "sqlite3": "^6.0.1"
+  }
+}
